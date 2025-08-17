@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "tree-plantation-13b0c",
+  "private_key_id": "acae928ec629adecd35612f4e359219f42737359",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC6KVfvB2hN5Sev\nF1Qp/CokfRBXjj42DZkDoWA4K58x+OKRmBw61yC1mHbI0ba1w8JBhjz2jHHWZNGE\nqiiBUC1Yaq3SnWjgcGuV9FE3iyP+Wk7qWz85MzPc5jP1V+P8xasEtgH9NLyaYwOi\nGu1AmG7/v6JhLhJQONgJ0bax+kJ8pKVAv3ehzgs6P0Aq0Vsk5J/ZTGjyISuSnqMz\naUg+U4ZYB4cvP7HQUPoK5yrCqFK7gH+ONpawJCqJKKR+n5FlQOfCT7AKtoqUcTVm\nCgBxaOjDA0Hr3nhoG2O63Cn8WQd0Akw+UROPCYOFODzZrtH2NN+2pnFog1KmlgEl\nsAMyy91RAgMBAAECggEACrSRcLa3lhEpOs2n4qE0aDRD8hEFPVUDWVzYnGpPxY8n\nMlGxv+V6pU6+9/XtYJ8BBwUZ8OCrNDXIga1KVoNelDDQTaYNL6jvWuh5mizXdUtK\nsfns1RR/dULMtp1nCDRyzPrNevrjJKqwfQw43AfYDD+ALj/4wCHAtLHZZHs8gw/Y\nrR8Gcn5PWy66NK8qePGi+5mrZUpn474J5kbYnAfkKYRXcj1CiviTGJKgcTdlj56d\nNtkcDLUfLMHrlf8WLom0MzRPm9GMGwq/CCL685vzXk7zMphw8Kcel2nkrIWDORb1\n1ddW0tStz3Zb1lKkk3Mi3JinlSMaExDhOljOubVwMQKBgQDhSK6R/YQzOkRDwQlS\nn9S7rtgULn9AAh1XjxCEVEdP/d7Dzp8XyJOFfySlm3tWE9CpzJ4VbyOvTcv54VMn\nA4nfejMdK/bwieKxNcP2lxb78eIRylHrgYb7YQtxbk1upq20Sh5/6yyJCQ6oxDij\nMXX+mF1Fr2nzPVYcW+MCLpPwyQKBgQDTiyGekmOh3NKPXMPcswqQYPSckNYpKgrA\nz8lPpgTLj2WTzll2gXUTD4XtnlSnipXQMFQpB3S/GWRaVJIlxFX3J0BMjozMJfmu\n59h3WFkpK2IO06TvDINOsGxeqMMNGmpIzGW/oNccM4DCaisC5ftDJ7oAntmKdykm\n82dYpCiUSQKBgE9Mw05WW9ugbfkfkQWJh1uNXzgzac2BMQzqKhk6hWOt7GUmbS/1\nBaCfMaotwct57CBpC1hmJ7yEeQF7hEaeY0DMBgQFvsXK84YHc/RwGMIU0cwLWKy6\nimYgMeP6vLzvZQOqd3P1t1aBXqyfbYRcW7mDroliBrx9YbtXyN+yv5apAoGAHuZy\n2bvea9VauHA/d+x7PY28DWamscqfWXzAli7VAnsGxmlc7g+I72jUElqPWQ3IRmnY\n0UlyhzuJShySYIvmVrzYCpbEAEoHx8G7/+ra00WwBCRsMjLst0DUA5u5Kh/SqKGa\ntzwiT89CHqPtdnXrluqlo9OQSUaQr0zcqrkH6GkCgYEAmZduEH4EDVsD64CZviIC\n5KIMemmnbI0cylx/uTzTjhPLl8IKsy32h7yUvkIWhyqhZn5Nn+hZP1zgz02eRO3n\nZYRndKsplXgKKdSIZ6eFB5AEcKte47/nipURkFnYpnswctUdOP9xVzoLzxY718ni\niGH4x1bapieK87f5r9dITDQ=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@tree-plantation-13b0c.iam.gserviceaccount.com",
+  "client_id": "113972671009661419716",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40tree-plantation-13b0c.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
